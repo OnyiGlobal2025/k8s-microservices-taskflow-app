@@ -23,7 +23,7 @@ The application includes:
 - NGINX Ingress for browser access
 - readiness probes and rolling update strategy
 
-# 🚀 Live Project Preview
+#  Live Project Preview
 
 ![App UI](docs/screenshots/k8s-ingress-app-working-kind.png)
 
