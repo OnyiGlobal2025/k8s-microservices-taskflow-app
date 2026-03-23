@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: taskflow-frontend-service
+  namespace: taskflow
+  labels:
+    app: taskflow-frontend
+spec:
+  selector:
+    app: taskflow-frontend
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: ClusterIP

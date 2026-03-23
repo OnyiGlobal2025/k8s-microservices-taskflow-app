@@ -1,0 +1,14 @@
+services:
+  frontend:
+    image: frontend-app
+    container_name: taskflow-frontend-compose
+    ports:
+      - "8080:80"
+
+  backend:
+    image: taskflow-backend
+    container_name: taskflow-backend-compose
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./backend/.env
